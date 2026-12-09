@@ -24,7 +24,10 @@ This **Add-on** adds mod compatibility to [Fresh Flower Pots](https://modrinth.c
 [Oh The Biomes We've Gone](https://modrinth.com/mod/oh-the-biomes-weve-gone)  
 [Ecologics](https://modrinth.com/mod/ecologics)  
 [Enderscape](https://modrinth.com/mod/enderscape)  
-[Supplementaries](https://modrinth.com/mod/supplementaries)
+[Supplementaries](https://modrinth.com/mod/supplementaries)  
+[Snowy Spirit](https://modrinth.com/mod/snowy-spirit)  
+[Arts & Crafts](https://modrinth.com/mod/artsandcrafts)  
+[Bountiful Fares](https://modrinth.com/mod/bountiful-fares)
 
 ---
 
